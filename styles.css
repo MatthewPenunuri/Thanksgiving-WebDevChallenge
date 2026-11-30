@@ -1,0 +1,128 @@
+:root {
+  --primary: #143b2b;
+  --accent: #1b41bd;
+  --bg: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: var(--bg);
+  color: #175200;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+header {
+  background: var(--primary);
+}
+
+.header-flex, .footer-flex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 0;
+  color: #fff;
+}
+
+.header-flex a, .footer-flex a {
+  color: #fff;
+
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+}
+
+.hero {
+  background: url("Yosemite Falls sunset.jpg") center/cover;
+}
+
+.hero-box {
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  padding: 60px 0;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: #111;
+  font-weight: bold;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius:  4px;
+}
+
+.sec {
+  padding: 40px  0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap:  20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0);
+}
+
+.card img, .feat-grid img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 16px;
+}
+
+.feat-sec {
+  background: #fff;
+}
+
+.feat-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+footer {
+  background: #081c15;
+  color: #fff;
+}
+
+@media (min-width: 768px) {
+  .header-flex, .footer-flex {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .feat-grid {
+    flex-direction: row;
+    align-items: center;
+  }
+  .feat-grid > * {
+    flex: 1;
+  }
+}
