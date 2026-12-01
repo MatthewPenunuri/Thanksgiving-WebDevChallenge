@@ -47,9 +47,10 @@ nav ul {
   padding: 0;
   margin: 0;
 }
-
+  /* I don't know how to make it unblurry */
 .hero {
-  background: url("Yosemite Falls sunset.jpg") center/cover;
+  background: url("Yosmite\ Falls\ sunset.jpg") center/cover;
+  
 }
 
 .hero-box {
